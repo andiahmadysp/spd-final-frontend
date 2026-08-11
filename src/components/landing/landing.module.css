@@ -1,0 +1,331 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 560px;
+  overflow: hidden;
+}
+
+.heroImageBg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.heroImageBg img {
+  animation: kenBurns 18s ease-out forwards;
+  transform-origin: center;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, 0.75) 100%);
+  pointer-events: none;
+}
+
+.heroContent {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  padding: 56px;
+  max-width: 680px;
+  animation: heroContentIn 0.9s ease 0.2s both;
+}
+
+.heroHeading {
+  color: #ffffff;
+  font-size: 52px;
+  font-weight: 800;
+  margin: 0 0 16px;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.18);
+}
+
+.heroSub {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 18px;
+  font-weight: 400;
+  margin: 0 0 28px;
+  line-height: 1.5;
+}
+
+.heroActions {
+  display: flex;
+  gap: 14px;
+}
+
+.heroBtnPrimary {
+  background: var(--accent);
+  border: none;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 14px 26px;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: background 0.15s;
+  font-family: inherit;
+}
+
+.heroBtnPrimary:hover {
+  background: var(--accent-dark);
+}
+
+.heroBtnOutline {
+  background: transparent;
+  border: 1.5px solid rgba(255, 255, 255, 0.55);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 14px 26px;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: background 0.15s;
+  font-family: inherit;
+}
+
+.heroBtnOutline:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.trustWrapper {
+  background: #ffffff;
+  padding: 36px 48px;
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.trustItem {
+  display: flex;
+  align-items: center;
+}
+
+.trustStatContent {
+  padding: 0 40px;
+  text-align: center;
+}
+
+.trustValue {
+  font-size: 26px;
+  font-weight: 800;
+  color: #1a1a1a;
+}
+
+.trustLabel {
+  font-size: 14px;
+  font-weight: 500;
+  color: #666666;
+  margin-top: 4px;
+}
+
+.trustDivider {
+  width: 1px;
+  height: 40px;
+  background: #e8e8e8;
+}
+
+.catSection {
+  background: #ffffff;
+  padding: 80px 48px;
+  text-align: center;
+}
+
+.catHeading {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1a1a1a;
+  text-align: center;
+  margin: 0 0 28px;
+  letter-spacing: -0.015em;
+}
+
+.catGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.catCard {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(60, 40, 20, 0.08);
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.24s ease, box-shadow 0.24s ease;
+}
+
+.catCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 28px rgba(60, 40, 20, 0.15);
+}
+
+.catImageWrap {
+  width: 100%;
+  height: 140px;
+  overflow: hidden;
+}
+
+.catImageWrap img {
+  transition: transform 0.55s ease;
+}
+
+.catCard:hover .catImageWrap img {
+  transform: scale(1.07);
+}
+
+.catBody {
+  padding: 18px 20px;
+}
+
+.catName {
+  font-size: 17px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.catCount {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #666666;
+  margin-top: 4px;
+}
+
+.popularSection {
+  background: #f8f8f8;
+  padding: 80px 48px;
+  text-align: center;
+}
+
+.popularHeading {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1a1a1a;
+  text-align: center;
+  margin: 0 0 28px;
+  letter-spacing: -0.015em;
+}
+
+.popularGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.popularCta {
+  display: flex;
+  justify-content: center;
+  margin-top: 44px;
+}
+
+.popularBtnOutline {
+  background: transparent;
+  border: 1.5px solid var(--accent);
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 15px;
+  padding: 13px 28px;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: background 0.15s;
+}
+
+.popularBtnOutline:hover {
+  background: var(--accent-tint);
+}
+
+.whySection {
+  background: #ffffff;
+  padding: 80px 48px;
+  text-align: center;
+}
+
+.whyHeading {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1a1a1a;
+  text-align: center;
+  margin: 0 0 36px;
+  letter-spacing: -0.015em;
+}
+
+.whyGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.whyItem {
+  text-align: center;
+  padding: 0 12px;
+}
+
+.whyIconWrap {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: var(--accent-tint);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.whyTitle {
+  font-size: 19px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+}
+
+.whyDesc {
+  font-size: 15px;
+  font-weight: 400;
+  color: #666666;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.cta {
+  background: var(--accent);
+  padding: 72px 48px;
+  text-align: center;
+}
+
+.ctaHeading {
+  font-size: 34px;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 14px;
+  letter-spacing: -0.01em;
+}
+
+.ctaSub {
+  font-size: 17px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0 0 32px;
+}
+
+.ctaBtn {
+  background: #ffffff;
+  border: none;
+  color: var(--accent-dark);
+  font-weight: 800;
+  font-size: 16px;
+  padding: 15px 30px;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: background 0.15s;
+}
+
+.ctaBtn:hover {
+  background: #f2f2f2;
+}
