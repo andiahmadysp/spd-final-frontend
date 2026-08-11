@@ -1,0 +1,294 @@
+.authPage {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 45fr 55fr;
+  background: #ffffff;
+}
+
+.authVisual {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.authOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 62%, rgba(0, 0, 0, 0.65) 100%);
+  pointer-events: none;
+}
+
+.authCaptionBox {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  padding: 36px 40px;
+  pointer-events: none;
+}
+
+.authCaptionLabel {
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.authFeaturesBox {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  padding: 36px 40px;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.authFeatureItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff;
+  font-size: 14.5px;
+  font-weight: 600;
+}
+
+.authFormCol {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 56px 72px;
+  background: #ffffff;
+  overflow-y: auto;
+}
+
+.authFormInner {
+  max-width: 400px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.authBrandName {
+  font-size: 22px;
+  font-weight: 800;
+  color: #1a1a1a;
+  letter-spacing: -0.02em;
+  margin-bottom: 4px;
+}
+
+.authBrandAccent {
+  color: var(--accent);
+}
+
+.authBrandSub {
+  font-size: 14px;
+  font-weight: 500;
+  color: #666666;
+  margin-bottom: 36px;
+}
+
+.authHeading {
+  font-size: 27px;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin: 0 0 8px;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.authSubHeading {
+  font-size: 14.5px;
+  font-weight: 400;
+  color: #666666;
+  margin: 0 0 32px;
+}
+
+.authForm {
+  display: flex;
+  flex-direction: column;
+}
+
+.authField {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.authLabel {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.authInput {
+  height: 44px;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 0 14px;
+  font-size: 15px;
+  font-family: 'Manrope', sans-serif;
+  color: #1a1a1a;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.authInput:focus {
+  border-color: var(--accent);
+}
+
+.authPasswordWrap {
+  position: relative;
+}
+
+.authInputPassword {
+  width: 100%;
+  height: 44px;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 0 44px 0 14px;
+  font-size: 15px;
+  font-family: 'Manrope', sans-serif;
+  color: #1a1a1a;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.authInputPassword:focus {
+  border-color: var(--accent);
+}
+
+.authEyeBtn {
+  position: absolute;
+  right: 10px;
+  top: 0;
+  height: 44px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 0 4px;
+}
+
+.authStrengthBars {
+  display: flex;
+  gap: 5px;
+  margin-top: 4px;
+}
+
+.authBar {
+  height: 4px;
+  flex: 1;
+  border-radius: 4px;
+  background: #e8e8e8;
+  transition: background 0.2s;
+}
+
+.authStrengthLabel {
+  font-size: 12.5px;
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.authForgotRow {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 24px;
+}
+
+.authForgotLink {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.authForgotLink:hover {
+  color: var(--accent-dark);
+}
+
+.authBtnPrimary {
+  width: 100%;
+  height: 48px;
+  background: var(--accent);
+  border: none;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 15.5px;
+  font-family: 'Manrope', sans-serif;
+  cursor: pointer;
+  border-radius: 10px;
+  margin-bottom: 24px;
+  transition: background 0.15s;
+}
+
+.authBtnPrimary:hover {
+  background: var(--accent-dark);
+}
+
+.authSwitchText {
+  text-align: center;
+  font-size: 14px;
+  color: #666666;
+  margin: 0;
+}
+
+.authSwitchLink {
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.authSwitchLink:hover {
+  color: var(--accent-dark);
+}
+
+.authCheckboxRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 22px;
+  cursor: pointer;
+}
+
+.authCheckbox {
+  width: 18px;
+  height: 18px;
+  margin-top: 1px;
+  accent-color: var(--accent);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.authCheckboxLabel {
+  font-size: 13.5px;
+  color: #666666;
+  line-height: 1.5;
+}
+
+.authTermsLink {
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.authTermsLink:hover {
+  color: var(--accent-dark);
+}
+
+@media (max-width: 768px) {
+  .authPage {
+    grid-template-columns: 1fr;
+    min-height: 100vh;
+  }
+
+  .authVisual {
+    min-height: 240px;
+    height: 240px;
+  }
+
+  .authFormCol {
+    padding: 40px 28px;
+    justify-content: flex-start;
+  }
+}
